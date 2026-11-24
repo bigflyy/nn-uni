@@ -1,0 +1,10 @@
+Модель,Batch,lr,Снижение lr,Дисбаланс,Эпох до остановки,Лучшая эпоха,val loss,val Balanced Accuracy,скачок val loss,выброс val loss
+CNN-2-narrow,32,0.001,нет,class_weight,50,46,0.0239,1.0,0.1396,0.7434
+CNN-2-narrow-adam-lr0.0001,32,0.0001,нет,class_weight,50,47,0.1076,0.9833,0.0627,0.7197
+CNN-2-narrow-b64,64,0.001,нет,class_weight,31,23,0.0539,0.9967,0.1351,0.6326
+CNN-2-narrow-b128,128,0.001,нет,class_weight,31,23,0.1186,0.8997,0.1319,0.7309
+CNN-2-narrow-b64-lr0.0005,64,0.0005,нет,class_weight,29,21,0.0938,0.9064,0.1054,0.7351
+CNN-2-narrow-b128-lr0.002,128,0.002,нет,class_weight,31,23,0.1029,0.9281,0.1572,0.8433
+CNN-2-narrow-rlrop,32,0.001,ReduceLROnPlateau,class_weight,29,21,0.0544,0.9933,0.0728,0.7192
+CNN-2-narrow-b64-rlrop,64,0.001,ReduceLROnPlateau,class_weight,44,36,0.0953,0.9833,0.0562,0.7205
+CNN-2-narrow-no-weights,32,0.001,нет,нет,38,30,0.0238,1.0,0.0437,0.4045
