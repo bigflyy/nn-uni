@@ -1,0 +1,14 @@
+,Значение
+Python,3.12.10
+ОС,Windows-11-10.0.26300-SP0
+Процессор,"AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+GPU,NVIDIA GeForce RTX 4070 Laptop GPU
+scikit-learn,1.9.1
+Keras,3.15.1
+Бэкенд Keras,torch
+PyTorch,2.12.1+cu126
+SHAP,0.54.1
+NumPy,2.5.4
+pandas,3.1.0
+random_state (SEED),42
+Ядер для деревьев (N_JOBS),4

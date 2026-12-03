@@ -1,0 +1,7 @@
+Признак 1,Признак 2,Корреляция
+GenHlth,PhysHlth,0.524
+PhysHlth,DiffWalk,0.478
+GenHlth,DiffWalk,0.457
+Education,Income,0.449
+GenHlth,Income,-0.37
+MentHlth,PhysHlth,0.354

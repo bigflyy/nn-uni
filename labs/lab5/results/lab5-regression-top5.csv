@@ -1,0 +1,9 @@
+Модель,Метод,Топ-5
+GB,SHAP,"alcohol, volatile acidity, free sulfur dioxide, residual sugar, citric acid"
+GB,Встроенная,"alcohol, volatile acidity, free sulfur dioxide, pH, residual sugar"
+GB,Перестановочная,"alcohol, volatile acidity, free sulfur dioxide, residual sugar, citric acid"
+MLP,SHAP,"density, residual sugar, pH, volatile acidity, chlorides"
+MLP,Перестановочная,"density, residual sugar, pH, free sulfur dioxide, volatile acidity"
+RF,SHAP,"alcohol, volatile acidity, density, free sulfur dioxide, chlorides"
+RF,Встроенная,"alcohol, density, free sulfur dioxide, volatile acidity, chlorides"
+RF,Перестановочная,"alcohol, volatile acidity, density, free sulfur dioxide, residual sugar"

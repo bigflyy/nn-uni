@@ -1,0 +1,33 @@
+Задача,Признак,В скольких топ-5,Всего списков
+классификация,Age,11,11
+классификация,BMI,11,11
+классификация,HighChol,11,11
+классификация,HighBP,11,11
+классификация,GenHlth,11,11
+классификация,DiffWalk,0,11
+классификация,CholCheck,0,11
+классификация,AnyHealthcare,0,11
+классификация,Education,0,11
+классификация,HeartDiseaseorAttack,0,11
+классификация,Fruits,0,11
+классификация,HvyAlcoholConsump,0,11
+классификация,Income,0,11
+классификация,MentHlth,0,11
+классификация,NoDocbcCost,0,11
+классификация,PhysActivity,0,11
+классификация,PhysHlth,0,11
+классификация,Sex,0,11
+классификация,Smoker,0,11
+классификация,Stroke,0,11
+классификация,Veggies,0,11
+регрессия,volatile acidity,8,8
+регрессия,free sulfur dioxide,7,8
+регрессия,alcohol,6,8
+регрессия,residual sugar,6,8
+регрессия,density,5,8
+регрессия,pH,3,8
+регрессия,chlorides,3,8
+регрессия,citric acid,2,8
+регрессия,fixed acidity,0,8
+регрессия,sulphates,0,8
+регрессия,total sulfur dioxide,0,8

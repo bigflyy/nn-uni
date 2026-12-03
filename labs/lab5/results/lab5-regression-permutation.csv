@@ -1,0 +1,34 @@
+Модель,Признак,Среднее,Отклонение
+RF,fixed acidity,0.00935,0.00312
+RF,volatile acidity,0.03635,0.00557
+RF,citric acid,0.0137,0.0035
+RF,residual sugar,0.01837,0.00415
+RF,chlorides,0.01514,0.00372
+RF,free sulfur dioxide,0.02151,0.00443
+RF,total sulfur dioxide,0.00898,0.00202
+RF,density,0.0245,0.00507
+RF,pH,0.0143,0.00328
+RF,sulphates,0.00549,0.00189
+RF,alcohol,0.09263,0.01136
+GB,fixed acidity,0.00402,0.00317
+GB,volatile acidity,0.03076,0.00531
+GB,citric acid,0.01375,0.00364
+GB,residual sugar,0.01521,0.00686
+GB,chlorides,0.01076,0.00379
+GB,free sulfur dioxide,0.02671,0.00559
+GB,total sulfur dioxide,0.00638,0.00213
+GB,density,0.01196,0.00575
+GB,pH,0.00927,0.00442
+GB,sulphates,0.00222,0.00255
+GB,alcohol,0.11248,0.01556
+MLP,fixed acidity,0.01623,0.00702
+MLP,volatile acidity,0.02618,0.00673
+MLP,citric acid,0.01935,0.00811
+MLP,residual sugar,0.10826,0.01904
+MLP,chlorides,0.01948,0.00589
+MLP,free sulfur dioxide,0.02875,0.00514
+MLP,total sulfur dioxide,0.018,0.00697
+MLP,density,0.21127,0.02349
+MLP,pH,0.043,0.01235
+MLP,sulphates,0.01347,0.00625
+MLP,alcohol,0.0231,0.00987

@@ -1,0 +1,12 @@
+,RF,GB,MLP
+alcohol,0.22397,0.28955,0.08126
+chlorides,0.07756,0.06932,0.10788
+citric acid,0.06647,0.07185,0.06891
+density,0.1065,0.06,0.39182
+fixed acidity,0.02849,0.04487,0.06235
+free sulfur dioxide,0.08254,0.11084,0.09013
+pH,0.0511,0.06554,0.14645
+residual sugar,0.0571,0.08194,0.28187
+sulphates,0.02364,0.0416,0.08345
+total sulfur dioxide,0.05237,0.0543,0.06947
+volatile acidity,0.11232,0.133,0.11094

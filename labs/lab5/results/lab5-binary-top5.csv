@@ -1,0 +1,12 @@
+Модель,Метод,Топ-5
+GB,SHAP,"GenHlth, HighBP, Age, BMI, HighChol"
+GB,Встроенная,"HighBP, GenHlth, BMI, Age, HighChol"
+GB,Перестановочная,"GenHlth, BMI, Age, HighBP, HighChol"
+LogReg,SHAP,"GenHlth, HighBP, Age, BMI, HighChol"
+LogReg,|коэффициент|,"GenHlth, BMI, Age, HighBP, HighChol"
+LogReg,Перестановочная,"GenHlth, BMI, Age, HighBP, HighChol"
+MLP,SHAP,"GenHlth, BMI, Age, HighBP, HighChol"
+MLP,Перестановочная,"GenHlth, BMI, Age, HighBP, HighChol"
+RF,SHAP,"GenHlth, HighBP, BMI, HighChol, Age"
+RF,Встроенная,"GenHlth, HighBP, BMI, Age, HighChol"
+RF,Перестановочная,"GenHlth, BMI, Age, HighBP, HighChol"

@@ -1,0 +1,7 @@
+Признак 1,Признак 2,Корреляция
+residual sugar,density,0.839
+density,alcohol,-0.78
+free sulfur dioxide,total sulfur dioxide,0.616
+total sulfur dioxide,density,0.53
+residual sugar,alcohol,-0.451
+total sulfur dioxide,alcohol,-0.449
